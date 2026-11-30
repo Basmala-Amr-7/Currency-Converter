@@ -1,3 +1,4 @@
+
 # Currency Converter
 
 A simple and responsive Currency Converter built using HTML, CSS, and JavaScript. This project allows users to convert amounts between the Egyptian Pound (EGP) and several international currencies using predefined exchange rates.
@@ -49,6 +50,7 @@ A simple and responsive Currency Converter built using HTML, CSS, and JavaScript
 
 ```text
 Currency-Converter/
+│
 ├── index.html
 ├── style.css
 └── main.js
@@ -67,6 +69,9 @@ This project uses predefined exchange rates in JavaScript. The rates are for pra
 
 ## Author
 
-**Basmala Amr**
+**Basmala Amr Elsayed**
 
-GitHub: [Basmala-Amr-7](https://github.com/Basmala-Amr-7)
+- GitHub: [Basmala-Amr-7](https://github.com/Basmala-Amr-7)
+- Project Repository: [Currency Converter](https://github.com/Basmala-Amr-7/Currency-Converter)
+- Live Demo: [Open Project](https://currency-converter-eosin-eight-24.vercel.app/)
+- LinkedIn: [Basmala Amr](https://www.linkedin.com/in/basmala-amr-76aa8a37a/)
